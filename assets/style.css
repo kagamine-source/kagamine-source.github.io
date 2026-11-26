@@ -21,6 +21,20 @@ strong { color: var(--ink); font-weight: 550; }
 ::selection { color: var(--page); background: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
 
+.cursor-fire {
+  position: fixed;
+  z-index: 10;
+  top: 0;
+  left: 0;
+  width: 184px;
+  height: 184px;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-fire { display: none; }
+}
+
 .shell { width: min(var(--shell), calc(100% - 96px)); margin-inline: auto; }
 .skip-link {
   position: fixed;
