@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#f8fafb">
   <meta name="description" content="个人介绍、学习经历与个人技能。">
   <title>关于我 · 个人主页</title>
   <link rel="icon" href="assets/icon.png?v=2">
-  <link rel="stylesheet" href="assets/style.css?v=6">
+  <link rel="stylesheet" href="assets/style.css?v=7">
   <script src="assets/glass.js?v=2" defer></script>
   <script src="assets/cursor-fire.js?v=3" defer></script>
 </head>
@@ -24,12 +24,17 @@
       </nav>
     </div>
   </header>
-  <main class="shell inner" id="main" tabindex="-1">
-    <div class="section-heading">
-      <h1>关于我</h1>
-      <p>我是一名<strong>光电信息科学与工程</strong>专业的本科生。</p>
-    </div>
-    <div class="card-grid two-columns">
+  <main class="shell inner page-about" id="main" tabindex="-1" aria-labelledby="page-title">
+    <header class="section-heading">
+      <div>
+        <h1 id="page-title">关于我</h1>
+        <p>我是一名<strong>光电信息科学与工程</strong>专业的本科生。</p>
+      </div>
+      <figure class="page-visual">
+        <img src="assets/world-lens.webp" width="660" height="595" alt="蓝色光束穿过两枚透镜">
+      </figure>
+    </header>
+    <div class="card-grid two-columns about-cards">
       <section class="glass-card detail-card">
         <span class="motif motif-about" aria-hidden="true"></span>
         <h2>学习经历</h2>

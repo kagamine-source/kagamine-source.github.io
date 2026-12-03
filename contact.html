@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#f8fafb">
   <meta name="description" content="个人主页的联系方式与 GitHub 链接。">
   <title>联系方式 · 个人主页</title>
   <link rel="icon" href="assets/icon.png?v=2">
-  <link rel="stylesheet" href="assets/style.css?v=6">
+  <link rel="stylesheet" href="assets/style.css?v=7">
   <script src="assets/glass.js?v=2" defer></script>
   <script src="assets/cursor-fire.js?v=3" defer></script>
 </head>
@@ -24,20 +24,21 @@
       </nav>
     </div>
   </header>
-  <main class="shell inner" id="main" tabindex="-1">
-    <div class="section-heading">
-      <h1>联系方式</h1>
-    </div>
-    <div class="card-grid two-columns">
+  <main class="shell inner page-contact" id="main" tabindex="-1" aria-labelledby="page-title">
+    <header class="section-heading">
+      <h1 id="page-title">联系方式</h1>
+    </header>
+    <div class="card-grid contact-cards">
+      <a class="glass-card detail-card contact-link" href="https://github.com/kagamine-source">
+        <span class="motif motif-code" aria-hidden="true"></span>
+        <h2>GitHub</h2>
+        <p>@kagamine-source</p>
+        <span class="arrow arrow-diagonal" aria-hidden="true"></span>
+      </a>
       <section class="glass-card detail-card">
         <span class="motif motif-mail" aria-hidden="true"></span>
         <h2>公开邮箱</h2>
         <p>暂不公开</p>
-      </section>
-      <section class="glass-card detail-card">
-        <span class="motif motif-code" aria-hidden="true"></span>
-        <h2>GitHub</h2>
-        <p><a class="address" href="https://github.com/kagamine-source">@kagamine-source <span class="arrow arrow-diagonal" aria-hidden="true"></span></a></p>
       </section>
     </div>
   </main>

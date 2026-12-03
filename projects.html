@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#f8fafb">
   <meta name="description" content="项目作品展示与说明。">
   <title>项目作品 · 个人主页</title>
   <link rel="icon" href="assets/icon.png?v=2">
-  <link rel="stylesheet" href="assets/style.css?v=6">
+  <link rel="stylesheet" href="assets/style.css?v=7">
   <script src="assets/glass.js?v=2" defer></script>
   <script src="assets/cursor-fire.js?v=3" defer></script>
 </head>
@@ -24,11 +24,14 @@
       </nav>
     </div>
   </header>
-  <main class="shell inner" id="main" tabindex="-1">
-    <div class="section-heading">
-      <h1>项目作品</h1>
-    </div>
-    <div class="card-grid two-columns">
+  <main class="shell inner page-projects" id="main" tabindex="-1" aria-labelledby="page-title">
+    <header class="section-heading">
+      <h1 id="page-title">项目作品</h1>
+      <figure class="page-visual">
+        <img src="assets/world-prism.webp" width="660" height="595" alt="光束经过透明棱镜后分成多束彩光">
+      </figure>
+    </header>
+    <div class="card-grid project-cards">
       <section class="glass-card detail-card">
         <span class="motif motif-project" aria-hidden="true"></span>
         <h2>作品展示</h2>
