@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050910">
+  <meta name="description" content="陈子瞻，昆明理工大学光电信息科学与工程本科生。探索机器视觉、光学成像与嵌入式硬件。">
+  <title>光与视觉 · 陈子瞻</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/site.js"></script>
+  <script defer src="assets/three.min.js"></script>
+  <script defer src="assets/lens.js"></script>
+</head>
+<body class="index">
+  <a class="skip" href="#content">跳到正文</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="index.html" aria-label="陈子瞻的首页"><img src="assets/mark.svg" alt="" width="36" height="36">Zizhan</a>
+      <nav aria-label="主导航">
+        <a href="index.html" aria-current="page">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="projects.html">作品</a>
+        <a href="contact.html">联系</a>
+      </nav>
+      <a class="git" href="https://github.com/kagamine-source" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </header>
+  <main id="content">
+    <section class="hero wrap" aria-labelledby="hello">
+      <div class="bio">
+        <div class="tag">OPTOELECTRONICS</div>
+        <h1 id="hello">你好，我是<span>陈子瞻<b>.</b></span></h1>
+        <p class="degree">昆明理工大学<i></i>光电信息科学与工程</p>
+        <p class="interest">对光学成像、机器视觉和嵌入式硬件着迷。</p>
+        <div class="actions"><a href="projects.html" class="btn">查看作品 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><a class="secondary" href="about.html"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7.5" r="4.2"/><path d="M4 21a8 7 0 1 1 16 0"/></svg>关于我</a></div>
+      </div>
+      <div class="instrument">
+        <div class="orbit" aria-hidden="true"><div></div><div></div></div>
+        <div class="stage">
+          <img class="poster" src="assets/lens.webp" alt="蓝紫色镀膜的三维定焦镜头模型" width="1400" height="1200">
+          <canvas tabindex="0" aria-label="三维镜头，拖动或使用方向键旋转，Home 键复位"></canvas>
+        </div>
+        <div class="annotation" aria-hidden="true"><strong>50 MM</strong><span>F / 1.4</span></div>
+        <div class="controls">
+          <span class="hint"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M2 12h20M9 5l3-3 3 3m4 4 3 3-3 3m-4 4-3 3-3-3m-4-4-3-3 3-3"/></svg>拖动旋转</span><i></i>
+          <button class="expand" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>拆解镜头</span></button>
+          <button class="reset" aria-label="复位镜头" title="复位镜头"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v6h6M3.5 10a8.6 8.6 0 1 1 .8 7"/></svg></button>
+        </div>
+      </div>
+      <a class="scroll" href="#selected"><span></span>向下探索 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18m-6-6 6 6 6-6"/></svg></a>
+    </section>
+    <section id="selected" class="wrap feature">
+      <div><div class="tag">FEATURED PROJECT</div><h2>象棋小车</h2><p>识别出一枚棋子后，小车该往哪儿走？从图像里的一个框，到车轮的运动指令，我在这个项目里把视觉识别和电路设计接到了一起。</p><a href="projects.html" class="btn">探索项目 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+      <a class="preview" href="projects.html"><img src="assets/chess.svg" alt="打开象棋小车项目，查看棋子识别示意图"></a>
+    </section>
+  </main>
+  <footer class="wrap"><small>© 2026 陈子瞻</small><a href="https://github.com/kagamine-source"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> kagamine-source <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
+</body>
+</html>

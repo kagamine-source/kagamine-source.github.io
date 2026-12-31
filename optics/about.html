@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050910">
+  <meta name="description" content="从棋子标注到控制板设计，陈子瞻的学习经历与相机标定计划。">
+  <title>关于我 · 陈子瞻</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/site.js"></script>
+  
+</head>
+<body class="about">
+  <a class="skip" href="#content">跳到正文</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="index.html" aria-label="陈子瞻的首页"><img src="assets/mark.svg" alt="" width="36" height="36">Zizhan</a>
+      <nav aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="about.html" aria-current="page">关于我</a>
+        <a href="projects.html">作品</a>
+        <a href="contact.html">联系</a>
+      </nav>
+      <a class="git" href="https://github.com/kagamine-source" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </header>
+  <main id="content">
+    <section class="wrap inner split about-intro">
+      <div>
+        <div class="tag">ABOUT ME</div>
+        <h1>关于我<b>.</b></h1>
+        <p class="lead">我是陈子瞻，在昆明理工大学学习光电信息科学与工程。</p>
+        <p>我喜欢拆开一件东西，看里面的零件是怎么配合的。做象棋小车时，我最在意的是一个小问题：相机看见了棋子，小车怎么知道它离自己还有多远？</p>
+      </div>
+      <figure class="parts"><img src="assets/parts.webp" alt="定焦镜头沿光轴拆开，露出镜片、镜筒、光圈和卡口" width="1540" height="1386"><figcaption>镜头结构示意　 /　从镜片到卡口</figcaption></figure>
+    </section>
+    <section class="wrap timeline">
+      <h2>学习经历</h2>
+      <article><span>01　/　视觉起步</span><div><h3>先让程序认出棋子</h3><p>整理象棋图片时，我要把红黑双方的棋子分开标注。训练后再看预测框，我发现“框住了”只回答了位置问题。导出模型时还要核对类别表的顺序，否则同一个编号到了另一端，就可能被读成另一枚棋子。</p></div></article>
+      <article><span>02　/　硬件设计</span><div><h3>把图像坐标接到车上</h3><p>画控制板时，我沿着信号走了一遍，从主机的发送端追到控制器的接收端。两边接口上都写着收和发，只按相同的名字接反而会出错。我把两端的信号方向并排列出来，再核对原理图和板上的接口方向。</p></div></article>
+      <article><span>03　/　接下来</span><div><h3>用尺子验证相机的判断</h3><p>下一步我想固定好相机，让同一枚棋子依次停在几个已知距离上。把程序估算值与尺子读数画在一起，再改变相机俯角复测，看看误差究竟从哪里出现。</p><a href="projects.html" class="btn">查看象棋小车 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
+    </section>
+  </main>
+  <footer class="wrap"><small>© 2026 陈子瞻</small><a href="https://github.com/kagamine-source"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> kagamine-source <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
+</body>
+</html>

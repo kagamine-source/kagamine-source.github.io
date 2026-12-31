@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#050910">
+  <meta name="description" content="象棋小车的棋子识别与控制板设计。切换画面，观察棋子类别、识别框与中心偏移。">
+  <title>象棋小车 · 陈子瞻</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/site.js"></script>
+  
+</head>
+<body class="projects">
+  <a class="skip" href="#content">跳到正文</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="index.html" aria-label="陈子瞻的首页"><img src="assets/mark.svg" alt="" width="36" height="36">Zizhan</a>
+      <nav aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="projects.html" aria-current="page">作品</a>
+        <a href="contact.html">联系</a>
+      </nav>
+      <a class="git" href="https://github.com/kagamine-source" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </header>
+  <main id="content">
+    <section class="wrap inner split project-intro">
+      <div>
+        <div class="tag">SELECTED WORK　 /　 01</div>
+        <h1>象棋小车<b>.</b></h1>
+        <p class="lead">一枚红车，怎样变成一个方向？</p>
+        <p>小车要在多枚棋子里找到目标，再决定向哪一侧靠近。我负责棋子识别与控制板设计，把相机看到的位置转换成控制端能使用的信息。</p>
+        <div class="tags"><span>机器视觉</span><span>嵌入式系统</span><span>PCB 设计</span></div>
+      </div>
+      <figure class="demo">
+        <img id="capture" src="assets/chess.svg" alt="红车、黑马和黑卒分别标有识别框，红车位于画面右侧" width="840" height="560">
+        <div class="switch" role="group" aria-label="切换识别步骤">
+          <button data-view="frame" aria-pressed="false">原始画面</button>
+          <button data-view="chess" aria-pressed="true">棋子识别</button>
+          <button data-view="offset" aria-pressed="false">目标偏移</button>
+        </div>
+        <figcaption aria-live="polite"><span>交互示意图</span>　<output>识别框标出棋子的位置和类别。</output></figcaption>
+      </figure>
+    </section>
+    <section class="wrap timeline">
+      <h2>从识别到控制</h2>
+      <article><span>01　/　方法</span><div><h3>先辨认，再定位</h3><p>我把棋子按阵营和棋种标注，训练目标检测模型，再导出适合车载端使用的版本。切换到“目标偏移”，可以看到红车中心在画面中线右侧。这个偏移能提示朝向，实际距离还要结合相机标定来估算。</p></div></article>
+      <article><span>02　/　我的工作</span><div><h3>把每一个信号追到接口</h3><p>除了整理训练数据、核对类别和导出模型，我还设计了小车控制板。绘制原理图和布局时，我逐项核对主机通信、电机驱动与编码器反馈的连接，给后续接线和调试留出检查位置。</p></div></article>
+      <article><span>03　/　问题与改进</span><div><h3>暂停前的画面还能用吗？</h3><p>如果小车暂停时棋子被移动，缓存里的位置就过时了。恢复运行时，程序先比较图像采集时间和暂停时刻，等到新画面再判断。离线测试中，旧画面没有触发重新启动。</p></div></article>
+      <article><span>04　/　阶段成果</span><div><h3>模型与控制板设计已完成</h3><p>现阶段已有识别模型、车载端导出版本和控制板设计稿。下一步要在相机装好后核对测距，再做实车试推。上方插图用来说明识别步骤，实车效果仍待验证。</p></div></article>
+    </section>
+  </main>
+  <footer class="wrap"><small>© 2026 陈子瞻</small><a href="https://github.com/kagamine-source"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> kagamine-source <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
+</body>
+</html>
