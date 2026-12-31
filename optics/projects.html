@@ -3,55 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#050910">
-  <meta name="description" content="象棋小车的棋子识别与控制板设计。切换画面，观察棋子类别、识别框与中心偏移。">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="陈子瞻的光电作品集。昆明理工大学，光电信息科学与工程。机器视觉与嵌入式硬件设计。">
   <title>象棋小车 · 陈子瞻</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=2">
-  <script defer src="assets/site.js"></script>
+  <link rel="icon" type="image/svg+xml" href="assets/star.svg">
+  <link rel="stylesheet" href="assets/style.css?r=3">
+  <script defer src="assets/studio.js"></script>
   
 </head>
 <body class="projects">
-  <a class="skip" href="#content">跳到正文</a>
-  <header>
-    <div class="wrap top">
-      <a class="brand" href="index.html" aria-label="陈子瞻的首页"><img src="assets/mark.svg" alt="" width="36" height="36">Zizhan</a>
-      <nav aria-label="主导航">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="wrap" id="top">
+    <a href="index.html" class="logo"><img src="assets/star.svg" width="36" height="36" alt="">陈子瞻</a>
+    <nav aria-label="主导航">
         <a href="index.html">首页</a>
         <a href="about.html">关于我</a>
         <a href="projects.html" aria-current="page">作品</a>
         <a href="contact.html">联系</a>
-      </nav>
-      <a class="git" href="https://github.com/kagamine-source" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    </div>
+    </nav>
+    <a href="https://github.com/kagamine-source" target="_blank" rel="noopener" class="external">GitHub <svg class="arr" viewBox="0 0 24 24" aria-hidden="true" fill="none" style="transform:rotate(-45deg)"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7"/></svg></a>
   </header>
-  <main id="content">
-    <section class="wrap inner split project-intro">
-      <div>
-        <div class="tag">SELECTED WORK　 /　 01</div>
-        <h1>象棋小车<b>.</b></h1>
-        <p class="lead">一枚红车，怎样变成一个方向？</p>
-        <p>小车要在多枚棋子里找到目标，再决定向哪一侧靠近。我负责棋子识别与控制板设计，把相机看到的位置转换成控制端能使用的信息。</p>
-        <div class="tags"><span>机器视觉</span><span>嵌入式系统</span><span>PCB 设计</span></div>
-      </div>
-      <figure class="demo">
-        <img id="capture" src="assets/chess.svg" alt="红车、黑马和黑卒分别标有识别框，红车位于画面右侧" width="840" height="560">
-        <div class="switch" role="group" aria-label="切换识别步骤">
-          <button data-view="frame" aria-pressed="false">原始画面</button>
-          <button data-view="chess" aria-pressed="true">棋子识别</button>
-          <button data-view="offset" aria-pressed="false">目标偏移</button>
+  <main id="main">
+    <section class="wrap intro">
+      <div class="title"><h1>Work</h1><span>项目作品</span></div>
+      <div class="case">
+        <div class="text">
+          <div class="label">01　/　MACHINE VISION</div>
+          <h2>象棋小车</h2>
+          <p>画面中有三枚棋子，小车要找的是红车。我负责棋子识别和控制板设计，任务是把镜头里的图像变成小车能用的位置信息。</p>
+          <div class="steps" role="group" aria-label="切换示意图">
+            <button data-view="raw" aria-pressed="false"><span>01</span>原始画面<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" fill="none" style="transform:rotate(0deg)"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7"/></svg></button>
+            <button data-view="detect" aria-pressed="true"><span>02</span>识别棋子<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" fill="none" style="transform:rotate(0deg)"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7"/></svg></button>
+            <button data-view="track" aria-pressed="false"><span>03</span>目标偏移<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" fill="none" style="transform:rotate(0deg)"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7"/></svg></button>
+          </div>
         </div>
-        <figcaption aria-live="polite"><span>交互示意图</span>　<output>识别框标出棋子的位置和类别。</output></figcaption>
-      </figure>
+        <figure class="demo" data-mode="detect">
+          <div class="board">
+            <img src="assets/field.webp" width="2000" height="1380" alt="三枚象棋中，红车位于右下，黑马在左，黑卒在右上">
+            <svg viewBox="0 0 1000 690" fill="none" aria-hidden="true">
+              <g class="boxes"><g transform="translate(652 34)"><rect width="239" height="227" stroke="#1a1815" stroke-width="2"/><path fill="#1a1815" d="M-1 -1h89v41h-89z"/><text font-size="23" fill="#fff" x="20" y="28">黑卒</text></g><g transform="translate(78 118)"><rect width="300" height="297" stroke="#1a1815" stroke-width="2"/><path fill="#1a1815" d="M-1 -1h89v41h-89z"/><text font-size="23" fill="#fff" x="20" y="28">黑马</text></g><g transform="translate(399 269)"><rect width="390" height="352" stroke="#1a1815" stroke-width="2"/><path fill="#1a1815" d="M-1 -1h89v41h-89z"/><text font-size="23" fill="#fff" x="20" y="28">红车</text></g></g>
+              <g class="offset" stroke="#151412" stroke-width="3"><path d="M500 0V690M594 435v232" stroke-dasharray="9 8"/>
+                <circle cx="594" cy="435" r="10" fill="white"/><path d="M500 649h94l-14-10m14 10-14 10"/></g>
+            </svg>
+          </div>
+          <figcaption><span>原理示意图</span><output aria-live="polite">识别框标记棋种和阵营。</output></figcaption>
+        </figure>
+      </div>
     </section>
-    <section class="wrap timeline">
-      <h2>从识别到控制</h2>
-      <article><span>01　/　方法</span><div><h3>先辨认，再定位</h3><p>我把棋子按阵营和棋种标注，训练目标检测模型，再导出适合车载端使用的版本。切换到“目标偏移”，可以看到红车中心在画面中线右侧。这个偏移能提示朝向，实际距离还要结合相机标定来估算。</p></div></article>
-      <article><span>02　/　我的工作</span><div><h3>把每一个信号追到接口</h3><p>除了整理训练数据、核对类别和导出模型，我还设计了小车控制板。绘制原理图和布局时，我逐项核对主机通信、电机驱动与编码器反馈的连接，给后续接线和调试留出检查位置。</p></div></article>
-      <article><span>03　/　问题与改进</span><div><h3>暂停前的画面还能用吗？</h3><p>如果小车暂停时棋子被移动，缓存里的位置就过时了。恢复运行时，程序先比较图像采集时间和暂停时刻，等到新画面再判断。例如，暂停时把红车从右边挪到左边，程序就需要舍弃先前向右的判断。离线测试中，旧画面没有触发重新启动。</p></div></article>
-      <article><span>04　/　阶段成果</span><div><h3>模型与控制板设计已完成</h3><p>现阶段已有识别模型、车载端导出版本和控制板设计稿。下一步要在相机装好后核对测距，再做实车试推。上方插图用来说明识别步骤，实车效果仍待验证。</p><a class="btn" href="contact.html">联系我聊项目 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
-    </section>
+    <section class="wrap notes"><h2>从像素到车轮</h2>
+      <article><span>(01)</span><h3>识别与定位</h3><p>我按阵营和棋种整理训练数据，训练检测模型，再导出适合车载端使用的版本。点选“目标偏移”可以看到，红车中心在画面中线右侧。这个偏移能提示朝向，实际距离还要结合相机标定来估算。</p></article>
+      <article><span>(02)</span><h3>硬件设计</h3><p>我绘制了控制板原理图并参与布线，逐项核对主机通信、电机驱动与编码器反馈的信号方向。后续调试时，就可以沿着接口区分问题出在识别、指令传输还是车轮反馈。</p></article>
+      <article><span>(03)</span><h3>暂停时的旧画面</h3><p>假如暂停时把红车从右边挪到左边，缓存画面仍会提示小车向右。处理方法是比较图像采集时间和暂停时刻，恢复时等新画面再判断。离线测试中，旧画面没有触发重新启动。</p></article>
+      <article><span>(04)</span><h3>阶段成果</h3><p>目前已有识别模型、车载端导出版本和控制板设计稿。上图是为解释识别流程绘制的示意图。相机安装后的测距和实车试推仍待验证。</p></article>
+    </section><div class="wrap next"><a href="contact.html">联系我聊项目<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" fill="none" style="transform:rotate(-45deg)"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
   </main>
-  <footer class="wrap"><small>© 2026 陈子瞻</small><a href="https://github.com/kagamine-source"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> kagamine-source <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
+  <footer class="wrap"><span>© 2026　陈子瞻</span><a href="mailto:kagaminel689@gmail.com">kagaminel689@gmail.com</a><a href="#top">回到顶部 <svg class="arr" viewBox="0 0 24 24" aria-hidden="true" fill="none" style="transform:rotate(-90deg)"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7"/></svg></a></footer>
 </body>
 </html>

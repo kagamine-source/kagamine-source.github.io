@@ -3,45 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#050910">
-  <meta name="description" content="从棋子标注到控制板设计，陈子瞻的学习经历与相机标定计划。">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="陈子瞻的光电作品集。昆明理工大学，光电信息科学与工程。机器视觉与嵌入式硬件设计。">
   <title>关于我 · 陈子瞻</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=2">
-  <script defer src="assets/site.js"></script>
-  
+  <link rel="icon" type="image/svg+xml" href="assets/star.svg">
+  <link rel="stylesheet" href="assets/style.css?r=3">
+  <script defer src="assets/studio.js"></script>
+  <script defer src="assets/sculpture.js"></script>
 </head>
 <body class="about">
-  <a class="skip" href="#content">跳到正文</a>
-  <header>
-    <div class="wrap top">
-      <a class="brand" href="index.html" aria-label="陈子瞻的首页"><img src="assets/mark.svg" alt="" width="36" height="36">Zizhan</a>
-      <nav aria-label="主导航">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="wrap" id="top">
+    <a href="index.html" class="logo"><img src="assets/star.svg" width="36" height="36" alt="">陈子瞻</a>
+    <nav aria-label="主导航">
         <a href="index.html">首页</a>
         <a href="about.html" aria-current="page">关于我</a>
         <a href="projects.html">作品</a>
         <a href="contact.html">联系</a>
-      </nav>
-      <a class="git" href="https://github.com/kagamine-source" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
-    </div>
+    </nav>
+    <a href="https://github.com/kagamine-source" target="_blank" rel="noopener" class="external">GitHub <svg class="arr" viewBox="0 0 24 24" aria-hidden="true" fill="none" style="transform:rotate(-45deg)"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7"/></svg></a>
   </header>
-  <main id="content">
-    <section class="wrap inner split about-intro">
-      <div>
-        <div class="tag">ABOUT ME</div>
-        <h1>关于我<b>.</b></h1>
-        <p class="lead">我是陈子瞻，在昆明理工大学学习光电信息科学与工程。</p>
-        <p>我喜欢拆开一件东西，看里面的零件是怎么配合的。做象棋小车时，我最在意的是一个小问题：相机看见了棋子，小车怎么知道它离自己还有多远？</p>
+  <main id="main">
+    <section class="wrap intro">
+      <div class="title"><h1>About</h1><span>个人介绍</span></div>
+      <div class="self">
+        <div class="text">
+          <h2>我是陈子瞻。</h2>
+          <p>我在昆明理工大学读光电信息科学与工程。做象棋小车时，我一直想把一件事弄明白。人一眼就能看出棋子在远处，相机拍到的却只是一块圆形图案。怎么从这张图推算出距离？</p>
+          <p>为了找到答案，我从图像标注学到相机标定，又开始自己画电路板。我喜欢沿着信号走，从镜头一路追到电机。</p>
+        </div>
+        <div class="specimen"><div class="object" data-start="1">
+          <img class="fallback" width="1000" height="1000" src="assets/study1.webp" alt="折射黑色文字与朱红色球体的透明玻璃雕塑">
+          <canvas tabindex="0" aria-label="光学雕塑，拖动或用左右方向键旋转，Home 键复位"></canvas>
+        </div></div>
       </div>
-      <figure class="parts"><img src="assets/parts.webp" alt="定焦镜头沿光轴拆开，露出镜片、镜筒、光圈和卡口" width="1540" height="1386"><figcaption>镜头结构示意　 /　从镜片到卡口</figcaption></figure>
     </section>
-    <section class="wrap timeline">
+    <section class="wrap notes">
       <h2>学习经历</h2>
-      <article><span>01　/　视觉起步</span><div><h3>先让程序认出棋子</h3><p>整理象棋图片时，我要把红黑双方的棋子分开标注。训练后再看预测框，我发现“框住了”只回答了位置问题。导出模型时还要核对类别表的顺序，否则同一个编号到了另一端，就可能被读成另一枚棋子。</p></div></article>
-      <article><span>02　/　硬件设计</span><div><h3>把图像坐标接到车上</h3><p>画控制板时，我沿着信号走了一遍，从主机的发送端追到控制器的接收端。两边接口上都写着收和发，只按相同的名字接反而会出错。我把两端的信号方向并排列出来，再核对原理图和板上的接口方向。</p></div></article>
-      <article><span>03　/　接下来</span><div><h3>用尺子验证相机的判断</h3><p>下一步我想固定好相机，让同一枚棋子依次停在几个已知距离上。把程序估算值与尺子读数画在一起，再改变相机俯角复测，看看误差究竟从哪里出现。</p><a href="projects.html" class="btn">查看象棋小车 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
-    </section>
+      <article><span>(01)</span><h3>视觉起步</h3><p>整理象棋图片时，我按阵营和棋种分别标注。模型能框住棋子以后，我又把训练用的类别表和车载端逐项对照。两边如果顺序不同，同一个编号就会被读成另一枚棋子。</p></article>
+      <article><span>(02)</span><h3>电路设计</h3><p>在控制板设计阶段，我把主机和控制器的接口方向逐项列出。两端都有发送和接收引脚，如果按同名相接，信息就传不过去。现在我会先沿着一条信号线确定谁发谁收，再复核原理图和板上的接口方向。</p></article>
+      <article><span>(03)</span><h3>下一步</h3><p>我打算把相机固定好，让同一枚棋子依次停在几个已知距离上。把程序估算值与尺子读数画在一起，再改变相机俯角复测，观察误差是怎样随位置变化的。</p></article>
+    </section><div class="wrap next"><a href="projects.html">看我的作品<svg class="arr" viewBox="0 0 24 24" aria-hidden="true" fill="none" style="transform:rotate(-45deg)"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7"/></svg></a></div>
   </main>
-  <footer class="wrap"><small>© 2026 陈子瞻</small><a href="https://github.com/kagamine-source"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> kagamine-source <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
+  <footer class="wrap"><span>© 2026　陈子瞻</span><a href="mailto:kagaminel689@gmail.com">kagaminel689@gmail.com</a><a href="#top">回到顶部 <svg class="arr" viewBox="0 0 24 24" aria-hidden="true" fill="none" style="transform:rotate(-90deg)"><path d="M2 12h19m-8-8 8 8-8 8" stroke="currentColor" stroke-width="1.7"/></svg></a></footer>
 </body>
 </html>
