@@ -7,7 +7,7 @@
   <meta name="description" content="象棋小车的棋子识别与控制板设计。切换画面，观察棋子类别、识别框与中心偏移。">
   <title>象棋小车 · 陈子瞻</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=2">
   <script defer src="assets/site.js"></script>
   
 </head>
@@ -48,8 +48,8 @@
       <h2>从识别到控制</h2>
       <article><span>01　/　方法</span><div><h3>先辨认，再定位</h3><p>我把棋子按阵营和棋种标注，训练目标检测模型，再导出适合车载端使用的版本。切换到“目标偏移”，可以看到红车中心在画面中线右侧。这个偏移能提示朝向，实际距离还要结合相机标定来估算。</p></div></article>
       <article><span>02　/　我的工作</span><div><h3>把每一个信号追到接口</h3><p>除了整理训练数据、核对类别和导出模型，我还设计了小车控制板。绘制原理图和布局时，我逐项核对主机通信、电机驱动与编码器反馈的连接，给后续接线和调试留出检查位置。</p></div></article>
-      <article><span>03　/　问题与改进</span><div><h3>暂停前的画面还能用吗？</h3><p>如果小车暂停时棋子被移动，缓存里的位置就过时了。恢复运行时，程序先比较图像采集时间和暂停时刻，等到新画面再判断。离线测试中，旧画面没有触发重新启动。</p></div></article>
-      <article><span>04　/　阶段成果</span><div><h3>模型与控制板设计已完成</h3><p>现阶段已有识别模型、车载端导出版本和控制板设计稿。下一步要在相机装好后核对测距，再做实车试推。上方插图用来说明识别步骤，实车效果仍待验证。</p></div></article>
+      <article><span>03　/　问题与改进</span><div><h3>暂停前的画面还能用吗？</h3><p>如果小车暂停时棋子被移动，缓存里的位置就过时了。恢复运行时，程序先比较图像采集时间和暂停时刻，等到新画面再判断。例如，暂停时把红车从右边挪到左边，程序就需要舍弃先前向右的判断。离线测试中，旧画面没有触发重新启动。</p></div></article>
+      <article><span>04　/　阶段成果</span><div><h3>模型与控制板设计已完成</h3><p>现阶段已有识别模型、车载端导出版本和控制板设计稿。下一步要在相机装好后核对测距，再做实车试推。上方插图用来说明识别步骤，实车效果仍待验证。</p><a class="btn" href="contact.html">联系我聊项目 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
     </section>
   </main>
   <footer class="wrap"><small>© 2026 陈子瞻</small><a href="https://github.com/kagamine-source"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56l-.01-2.15c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.03 1.78 2.71 1.27 3.37.97.11-.75.4-1.27.73-1.56-2.57-.29-5.28-1.28-5.28-5.73 0-1.27.45-2.3 1.2-3.12-.12-.29-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11 11 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.79.11 3.08.75.82 1.2 1.85 1.2 3.12 0 4.46-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.16v3.2c0 .31.2.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg> kagamine-source <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>

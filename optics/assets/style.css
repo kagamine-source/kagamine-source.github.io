@@ -241,3 +241,10 @@ figcaption{color:#96a9c4;font-size:14px;text-align:center;margin-top:16px;line-h
   *,*:before,*:after{animation:none!important;transition:none!important}
 }
 .split p,.split .lead{text-wrap:balance}
+/* Let narrow-screen users tap the whole width of a step. */
+@media(max-width:620px){
+  .switch button{height:46px;font-size:14px}
+  .demo figcaption{font-size:13px;min-height:3.5em}
+  .demo figcaption span{display:block}
+  .timeline .btn{margin-top:24px}
+}
